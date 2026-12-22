@@ -1,4 +1,4 @@
-<img src="assets/banner.svg" width="100%" alt="jean luca. python, data and automation.">
+<img src="assets/banner.svg" width="100%" alt="jean luca. back-end, data and ai.">
 
 <p align="center"><a href="https://www.linkedin.com/in/jeanlucanovaesgomes/"><b>LINKEDIN</b></a> &nbsp;·&nbsp; <a href="mailto:jeanlngomes.dev@gmail.com"><b>EMAIL</b></a></p>
 
@@ -13,10 +13,10 @@ jean@brasil:~$ whoami
 
 jean@brasil:~$ cat looking_for.txt
 internships and junior roles in
-back-end, data and automation
+java back-end, data and ai
 ```
 
-<p align="center"><b>em português</b> · estudo Engenharia da Computação na Facens e faço estágio em RPA na Huawei Brasil.<br>Trabalho com Python, estudo Java e Spring Boot e busco estágio ou vaga júnior.</p>
+<p align="center"><b>em português</b> · estudo Engenharia da Computação na Facens e faço estágio em RPA na Huawei Brasil.<br>Trabalho com Python, estudo Java e Spring Boot e busco estágio<br>ou vaga júnior em back-end, dados ou IA.</p>
 
 <img src="assets/projects.svg" width="100%" alt="what i've built">
 
