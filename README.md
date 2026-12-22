@@ -1,107 +1,52 @@
-<div align="center">
+<img src="assets/banner.svg" width="100%" alt="jean luca. python, data and automation.">
 
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=700&size=30&pause=1000&color=FFFFFF&center=true&vCenter=true&width=750&lines=Jean+Luca+Novaes+Gomes" alt="Jean Luca Novaes Gomes" />
+<p align="center"><a href="https://www.linkedin.com/in/jeanlucanovaesgomes/"><b>LINKEDIN</b></a> &nbsp;·&nbsp; <a href="mailto:jeanlngomes.dev@gmail.com"><b>EMAIL</b></a></p>
 
-<br/>
+```text
+jean@brasil:~$ whoami
+> computer engineering student, facens
+> rpa intern @ huawei brasil
+  oct 2025 to now
+> before that: rpa intern @ facens
+  dec 2023 to sep 2025
+> learning java and spring boot
 
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=400&size=16&pause=1000&color=58A6FF&center=true&vCenter=true&width=750&lines=Software+Engineering+Student+%C2%B7+Backend+%26+Systems+Focus" alt="subtitle" />
+jean@brasil:~$ cat looking_for.txt
+internships and junior roles in
+back-end, data and automation
+```
 
-<br/>
+<p align="center"><b>em português</b> · estudo Engenharia da Computação na Facens e faço estágio em RPA na Huawei Brasil.<br>Trabalho com Python, estudo Java e Spring Boot e busco estágio ou vaga júnior.</p>
 
-*Building systems that actually work — one bug at a time.*
+<img src="assets/projects.svg" width="100%" alt="what i've built">
 
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/jeanlucanovaesgomes/)
-[![Gmail](https://img.shields.io/badge/Gmail-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:SEU-EMAIL)
-[![Instagram](https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white)](https://instagram.com/SEU-INSTAGRAM)
+<table>
+<tr>
+<td width="33%" valign="top">
+<img src="assets/card-rag.svg" width="100%" alt="">
+<br><br><b>CS:GO RAG</b><br><br>
+Answers questions about match statistics, running locally in Docker. A university team project: I worked on the gold data layer and built the embeddings, the Milvus search and the MLflow query tracking.
+<br><br><a href="https://github.com/jlngomes/rag__project">code</a>
+</td>
+<td width="33%" valign="top">
+<img src="assets/card-downloader.svg" width="100%" alt="">
+<br><br><b>Video downloader</b><br><br>
+The sound team I help needed videos for the big screen, and the sites we tried kept failing. I wrote a Python script that solved it.
+<br><br><a href="https://github.com/jlngomes/DownloadVideos">code</a>
+</td>
+<td width="33%" valign="top">
+<img src="assets/card-challenges.svg" width="100%" alt="">
+<br><br><b>Coding challenges</b><br><br>
+Algorithms and data structures solved in Python. Ongoing practice.
+<br><br><a href="https://github.com/jlngomes/coding-challenges">code</a>
+</td>
+</tr>
+</table>
 
+<img src="assets/toolbox.svg" width="100%" alt="what i work with">
 
+<img src="assets/tools.svg" width="100%" alt="Python, Pandas, Selenium, Docker, PostgreSQL, Milvus, MLflow, Git, Java, Spring Boot">
 
-</div>
+<p align="center"><b>at work</b> · Python, Pandas, Selenium<br><b>in projects</b> · Docker, PostgreSQL, Milvus, MLflow, Git<br><b>learning</b> · Java, Spring Boot</p>
 
----
-
-## 👨‍💻 About Me
-
-I'm a Software Engineering student with **2+ years of internship experience**, currently focused on becoming a strong backend engineer.
-
-I love solving logic problems, making things work end-to-end, and understanding systems deeply.
-My current goal is to land a **junior backend/software engineering role** and grow fast.
-
-- 🎓 Studying **Software Engineering**
-- 💼 **2+ years** of internship experience with Python
-- 🔭 Currently learning: **SQL, FastAPI, REST APIs**
-- 🎯 Next milestone: First junior role in backend or software engineering
-- 📍 Brazil
-
----
-
-## 🛠️ Tech Stack
-
-**Languages**
-
-![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
-![C](https://img.shields.io/badge/C-00599C?style=for-the-badge&logo=c&logoColor=white)
-![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
-
-**Tools & Ecosystem**
-
-![Pandas](https://img.shields.io/badge/Pandas-150458?style=for-the-badge&logo=pandas&logoColor=white)
-![Docker](https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white)
-![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
-![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)
-
-**Currently Learning**
-
-![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=for-the-badge&logo=postgresql&logoColor=white)
-![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=for-the-badge&logo=fastapi&logoColor=white)
-
----
-
-## 🚀 Featured Projects
-
-### 🤖 CS:GO RAG System
-> *Retrieval-Augmented Generation system built from scratch*
-
-A conversational AI system specialized in CS:GO knowledge, built entirely from scratch as part of a university project. Implements the full RAG pipeline: document ingestion, vector embeddings, retrieval, and response generation.
-
-**Tech:** Python · Docker · LLM Integration · Vector Search
-
-[![Repo](https://img.shields.io/badge/View_Repository-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/jlngomes/rag__project)
-
----
-
-<!-- 
-  ⬇️ PRÓXIMOS PROJETOS — adicione aqui conforme for construindo
-
-### 🌐 [Nome do Projeto]
-> *Uma linha descrevendo o problema que ele resolve*
-
-Breve descrição do que faz, decisões técnicas que você tomou e por quê.
-
-**Tech:** FastAPI · PostgreSQL · Docker
-
-[![Repo](https://img.shields.io/badge/View_Repository-181717?style=for-the-badge&logo=github&logoColor=white)](LINK)
--->
-
----
-
-## 🐍 Contribution Graph
-
-<div align="center">
-
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/jlngomes/jlngomes/output/github-contribution-grid-snake-dark.svg">
-  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/jlngomes/jlngomes/output/github-contribution-grid-snake.svg">
-  <img alt="github contribution grid snake animation" src="https://raw.githubusercontent.com/jlngomes/jlngomes/output/github-contribution-grid-snake.svg">
-</picture>
-
-</div>
-
----
-
-<div align="center">
-
-*Open to junior opportunities in backend engineering and software development.*
-*Feel free to reach out — I'm always up for a good conversation about tech.*
-
-</div>
+<p align="center"><sub>the skyline in the banner is my name in binary: tall is 1, short is 0.</sub></p>
