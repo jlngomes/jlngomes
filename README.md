@@ -24,9 +24,9 @@ Java back-end, data and AI
 <img src="assets/projects.svg" width="100%" alt="What I've built">
 
 <p align="center">
-<a href="https://github.com/jlngomes/rag__project"><img src="assets/card-rag.svg" width="268" alt="CS:GO RAG. Answers plain questions about CS:GO matches, with every service running in Docker. Built by a team at university: I worked on the gold layer and built the embeddings, the search in Milvus and the MLflow query tracking. View code."></a>
-<a href="mailto:jeanlngomes.dev@gmail.com?subject=Video%20downloader"><img src="assets/card-downloader.svg" width="268" alt="Video downloader. The sound team I help needed videos on the big screen, but the websites we tried kept crashing or failing. I wrote a Python script that solved it. It relies on yt-dlp and saves each video as an MP4 file, with no website in between. Code on request."></a>
-<a href="https://github.com/jlngomes/coding-challenges"><img src="assets/card-challenges.svg" width="268" alt="Coding challenges. Codewars problems solved in Python, from two sum to a hashtag generator, plus a linked list I am still building. It is where I practice data structures and algorithms, a few problems at a time, to keep my logic sharp. View code."></a>
+<a href="https://github.com/jlngomes/rag__project"><img src="assets/project-rag.svg" width="268" alt="CS:GO RAG. Answers plain questions about CS:GO matches, with every service running in Docker. Built by a team at university: I worked on the gold layer and built the embeddings, the search in Milvus and the MLflow query tracking. View code."></a>
+<a href="mailto:jeanlngomes.dev@gmail.com?subject=Video%20downloader"><img src="assets/project-downloader.svg" width="268" alt="Video downloader. The sound team I help needed videos on the big screen, but the websites we tried kept crashing or failing. I wrote a Python script that solved it. It relies on yt-dlp and saves each video as an MP4 file, with no website in between. Code on request."></a>
+<a href="https://github.com/jlngomes/coding-challenges"><img src="assets/project-challenges.svg" width="268" alt="Coding challenges. Codewars problems solved in Python, from two sum to a hashtag generator, plus a linked list I am still building. It is where I practice data structures and algorithms, a few problems at a time, to keep my logic sharp. View code."></a>
 </p>
 
 <img src="assets/toolbox.svg" width="100%" alt="What I work with">
