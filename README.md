@@ -1,6 +1,9 @@
 <img src="assets/banner.svg" width="100%" alt="Jean Luca. Back-end, data and AI.">
 
-<p align="center"><a href="https://www.linkedin.com/in/jeanlucanovaesgomes/"><b>LinkedIn</b></a> &nbsp;·&nbsp; <a href="mailto:jeanlngomes.dev@gmail.com"><b>Email</b></a></p>
+<p align="center">
+<a href="https://www.linkedin.com/in/jeanlucanovaesgomes/"><img src="assets/button-linkedin.svg" width="168" alt="LinkedIn"></a>
+<a href="mailto:jeanlngomes.dev@gmail.com"><img src="assets/button-email.svg" width="168" alt="Email"></a>
+</p>
 
 ```text
 jean@brasil:~$ whoami
@@ -20,28 +23,11 @@ Java back-end, data and AI
 
 <img src="assets/projects.svg" width="100%" alt="What I've built">
 
-<table>
-<tr>
-<td width="33%" valign="top">
-<img src="assets/card-rag.svg" width="100%" alt="">
-<br><br><b>CS:GO RAG</b><br><br>
-Answers questions about match statistics, running locally in Docker. A university team project: I worked on the gold data layer and built the embeddings, the Milvus search and the MLflow query tracking.
-<br><br><a href="https://github.com/jlngomes/rag__project">Code</a>
-</td>
-<td width="33%" valign="top">
-<img src="assets/card-downloader.svg" width="100%" alt="">
-<br><br><b>Video downloader</b><br><br>
-The sound team I help needed videos for the big screen, and the sites we tried kept failing. I wrote a Python script that solved it.
-<br><br><a href="https://github.com/jlngomes/DownloadVideos">Code</a>
-</td>
-<td width="33%" valign="top">
-<img src="assets/card-challenges.svg" width="100%" alt="">
-<br><br><b>Coding challenges</b><br><br>
-Algorithms and data structures solved in Python. Ongoing practice.
-<br><br><a href="https://github.com/jlngomes/coding-challenges">Code</a>
-</td>
-</tr>
-</table>
+<p align="center">
+<a href="https://github.com/jlngomes/rag__project"><img src="assets/card-rag.svg" width="268" alt="CS:GO RAG. Answers plain questions about CS:GO matches, with every service running in Docker. Built by a team at university: I worked on the gold layer and built the embeddings, the search in Milvus and the MLflow query tracking. View code."></a>
+<a href="mailto:jeanlngomes.dev@gmail.com?subject=Video%20downloader"><img src="assets/card-downloader.svg" width="268" alt="Video downloader. The sound team I help needed videos on the big screen, but the websites we tried kept crashing or failing. I wrote a Python script that solved it. It relies on yt-dlp and saves each video as an MP4 file, with no website in between. Code on request."></a>
+<a href="https://github.com/jlngomes/coding-challenges"><img src="assets/card-challenges.svg" width="268" alt="Coding challenges. Codewars problems solved in Python, from two sum to a hashtag generator, plus a linked list I am still building. It is where I practice data structures and algorithms, a few problems at a time, to keep my logic sharp. View code."></a>
+</p>
 
 <img src="assets/toolbox.svg" width="100%" alt="What I work with">
 
